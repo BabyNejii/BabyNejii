@@ -116,7 +116,7 @@ Not looking for magic — looking for the log line that explains the crash.
 
 <div align="center">
 
-### `> FOCUS 2026:` &nbsp; break into cybersecurity — CTFs, labs, and shipping real projects
+### `FOCUS 2027:` &nbsp; get certified
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by.+Now+get+back+to+work.;connection+closed+by+remote+host." alt="footer" />
 
